@@ -1,6 +1,8 @@
 
 # Roadside Rescue
 
+maintained by negiritesh002
+
 Roadside Rescue is a full-stack roadside assistance app that connects drivers with mechanics, tracks request status, and shows live mechanic location while a job is actively in progress.
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
